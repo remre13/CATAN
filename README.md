@@ -1,5 +1,7 @@
 # Catan Simulator & AI Sandbox
 
+![Gameplay Screenshot](screenshot.png)
+
 This is a 2D Catan simulator I built entirely in Python. While it is a fully playable game, I primarily designed it as a sandbox to test out heuristic-based AI decision-making and graph theory concepts. 
 When planning the board architecture, I quickly realized that a standard grid wouldn't work well for Catan. Instead, I modeled the board as a mathematical graph where intersections are nodes and paths are edges. This approach made it much easier to enforce strict building distance rules and allowed me to use a Depth-First Search (DFS) algorithm to dynamically calculate the Longest Road.
 The game includes three AI opponents driven by a custom state machine. I didn't want them making random moves, so I wrote heuristics that allow them to evaluate initial placements based on probability dots and resource diversity. They also have specific logic for domestic trading, managing their build queues, and deciding who to target with the Robber when a 7 is rolled.
